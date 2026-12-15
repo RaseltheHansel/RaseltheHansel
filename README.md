@@ -2,8 +2,6 @@
 <div align="center"> <img src="https://media1.tenor.com/m/2VLFsrPYr8AAAAAd/thomas-shelby-peaky-blinders.gif" width="200" /> </div>
 <div align="center">
 
-<h1 style="font-size:60px;">I'm Russelle Amorsolo 👋</h1>
-
 </div>
 
 ## 🚀 Tech Stack
